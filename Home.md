@@ -15,6 +15,8 @@ sudo yum install jenkins
 Jenkins requires Java in order to run, yet certain distros don’t include this by default. To install the Open Java Development Kit (OpenJDK) run the following:
 sudo yum install java
 
+![](https://github.com/vpepalla/LearningJenkins/blob/master/InstallJava.PNG)
+
 
 #How to configure jenkins user with sudo access
 
