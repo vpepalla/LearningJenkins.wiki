@@ -9,9 +9,9 @@ In this Blog, you will learn how to install Jenkins on Linux. On RPM-based distr
 sudo wget -O /etc/yum.repos.d/jenkins.repo http://pkg.jenkins-ci.org/redhat-stable/jenkins.repo
 sudo rpm --import https://jenkins-ci.org/redhat/jenkins-ci.org.key
 
-
 sudo yum install jenkins
 
+![](https://github.com/vpepalla/LearningJenkins/blob/master/images/JenkinsRepo.PNG)
 
 ### #Installation of Java on Linux
 Jenkins requires Java in order to run, yet certain distros don’t include this by default. To install the Open Java Development Kit (OpenJDK) run the following:
