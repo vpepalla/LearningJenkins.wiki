@@ -35,13 +35,15 @@ Defaults    !requiretty
 ![](https://github.com/vpepalla/LearningJenkins/blob/master/images/jenkins3.PNG)
 
 
-#How to change jenkins user shell for interactive session
+### #How to change jenkins user shell for interactive session
 
 change the user jenkins shell in /etc/passwd file to /bin/bash from sbin/nologin for interctive session .Also you can use this user to login all build and slave machines for advances build tasks.By the way this user jenkins will create during jenkins instalation by default.No additional configuration is required to create the user
 
 vi /etc/passwd
 
-#How to enable and start Jenkins service
+![](https://github.com/vpepalla/LearningJenkins/blob/master/images/jenkins4.PNG)
+
+### #How to enable and start Jenkins service
 
 Execute below commands
 
@@ -51,9 +53,9 @@ systemctl start jenkins
 
 systemctl status jenkins
 
+![](https://github.com/vpepalla/LearningJenkins/blob/master/images/jenkins5.PNG)
 
-
-#How to allow jenkins port in Firewall
+### #How to allow jenkins port in Firewall
 Note this is optional step.All distrunition we may not need below steps.If Jenkins is not accessble even if service up and running we have to execute below steps
 By default some of the distributions will block default 8080 port of jenkins.In thatuse we have to do allow 8080 port explisitly from server firewall config.
 
