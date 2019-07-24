@@ -62,7 +62,11 @@ By default some of the distributions will block default 8080 port of jenkins.In 
 firewall-cmd --permanent --add-port=8080/tcp
 firewall-cmd --reload
 
-#Configure jenkins
+### #Configure jenkins
 Login Jenkins with http://{{Hostname}}:8080/
 
+![](https://github.com/vpepalla/LearningJenkins/blob/master/images/Jenkins6.PNG)
+
 to Unlock we have enter value from master server /var/lib/jenkins/secrets/initialAdminPassword
+
+![](https://github.com/vpepalla/LearningJenkins/blob/master/images/Jenkins7.PNG)
