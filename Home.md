@@ -70,3 +70,11 @@ Login Jenkins with http://{{Hostname}}:8080/
 to Unlock we have enter value from master server /var/lib/jenkins/secrets/initialAdminPassword
 
 ![](https://github.com/vpepalla/LearningJenkins/blob/master/images/Jenkins7.PNG)
+
+Enter the intital password and click Continue you wil lsee below screen.
+
+![](https://github.com/vpepalla/LearningJenkins/blob/master/images/Jenkins8.PNG)
+
+Select Suggested Plugin to Proceed. then as a next step it will show below screen
+![](https://github.com/vpepalla/LearningJenkins/blob/master/images/Jenkins9.PNG)
+
