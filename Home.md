@@ -32,6 +32,8 @@ jenkins ALL=(ALL)  NOPASSWD: ALL
 
 Defaults    !requiretty
 
+![](https://github.com/vpepalla/LearningJenkins/blob/master/images/jenkins3.PNG)
+
 
 #How to change jenkins user shell for interactive session
 
