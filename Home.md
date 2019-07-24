@@ -77,4 +77,15 @@ Enter the intital password and click Continue you wil lsee below screen.
 
 Select Suggested Plugin to Proceed. then as a next step it will show below screen
 ![](https://github.com/vpepalla/LearningJenkins/blob/master/images/Jenkins9.PNG)
+Fill the form to Create First Admin User.Else you wish want to continue as Admin you can up to the choice of user.
+
+![](https://github.com/vpepalla/LearningJenkins/blob/master/images/Jenkins10.PNG) 
+
+After enter the form it will display below screen.
+
+![](https://github.com/vpepalla/LearningJenkins/blob/master/images/Jenkins11.PNG) 
+
+
+
+
 
