@@ -1,10 +1,10 @@
 Welcome to the Learning Jenkins wiki!
 
-### # LearningJenkins:
+# ### # LearningJenkins:
 
 In this Blog, you will learn how to install Jenkins on Linux. On RPM-based distributions, such as Red Hat Enterprise Linux (RHEL), CentOS, Fedora or Scientific Linux, you can install Jenkins through yum.
 
-### # Installation of a stable Jenkins version
+## ### # Installation of a stable Jenkins version
 
 sudo wget -O /etc/yum.repos.d/jenkins.repo http://pkg.jenkins-ci.org/redhat-stable/jenkins.repo
 
